@@ -1,0 +1,16 @@
+{
+  "appId": "com.sillyrng.game",
+  "appName": "Silly RNG",
+  "webDir": "www",
+  "server": {
+    "url": "https://luachua678-design.github.io/silly-rng-web/",
+    "cleartext": false,
+    "errorPath": "offline.html"
+  },
+  "android": {
+    "backgroundColor": "#07070f",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
