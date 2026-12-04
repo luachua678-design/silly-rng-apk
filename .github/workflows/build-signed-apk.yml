@@ -97,4 +97,3 @@ jobs:
         with:
           name: SillyRNG-Signed-APK
           path: SillyRNG-v1.0.0-signed.apk
-
