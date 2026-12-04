@@ -5,12 +5,22 @@
   "server": {
     "url": "https://luachua678-design.github.io/silly-rng-web/",
     "cleartext": false,
-    "errorPath": "offline.html"
+    "errorPath": "offline.html",
+    "allowNavigation": [
+      "*.github.io",
+      "*.firebaseapp.com",
+      "*.firebaseio.com",
+      "*.googleapis.com",
+      "accounts.google.com",
+      "*.google.com",
+      "*.gstatic.com"
+    ]
   },
   "android": {
     "backgroundColor": "#07070f",
     "allowMixedContent": false,
     "captureInput": true,
-    "webContentsDebuggingEnabled": false
+    "webContentsDebuggingEnabled": false,
+    "overrideUserAgent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36"
   }
 }
