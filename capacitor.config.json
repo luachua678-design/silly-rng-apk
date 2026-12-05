@@ -3,7 +3,7 @@
   "appName": "Silly RNG",
   "webDir": "www",
   "server": {
-    "url": "https://github.com/luachua678-design/silly-rng-web/",
+    "url": "https://luachua678-design.github.io/silly-rng-web/",
     "cleartext": false,
     "errorPath": "offline.html",
     "allowNavigation": [
